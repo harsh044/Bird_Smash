@@ -84,6 +84,3 @@ Everything runs natively on Android with a custom fixed-timestep 2D rigid-body p
 - **Stars (1–3):** Awarded automatically against each level's JSON-configured star thresholds; higher scores and stars unlock the next level and save automatically.
 
 ---
-
-on |
-| Quick Restart | Circular refresh button in the top-left HUD |
