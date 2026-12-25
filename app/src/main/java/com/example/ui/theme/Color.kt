@@ -1,0 +1,31 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Primary playful daylight cartoon palette
+val SkyBluePrimary = Color(0xFF1E9AE0)
+val SkyBlueLight = Color(0xFF69CEFF)
+val SkyBlueDeep = Color(0xFF0E6BA8)
+val MeadowGreen = Color(0xFF42B84A)
+val MeadowGreenDark = Color(0xFF28822F)
+val SunGold = Color(0xFFFFC928)
+val SunGoldDark = Color(0xFFD99000)
+val SunsetOrange = Color(0xFFFF7A2F)
+val SunsetOrangeDark = Color(0xFFCC4A0A)
+val WoodBrown = Color(0xFFA05A2C)
+val WoodBrownLight = Color(0xFFC87D44)
+val WoodBrownDark = Color(0xFF5D3114)
+val ParchmentCream = Color(0xFFFFF8E7)
+val ParchmentWarm = Color(0xFFF6E6C4)
+val InkBrown = Color(0xFF3A1F0E)
+val CrimsonRed = Color(0xFFE53935)
+val CrimsonRedDark = Color(0xFFB71C1C)
+val CobaltBlue = Color(0xFF29B6F6)
+val CharcoalBird = Color(0xFF37474F)
+val StarGold = Color(0xFFFFD54F)
+val StarEmpty = Color(0xFFD7C8AE)
+val GlassCyan = Color(0xFFA8ECFF)
+val StoneGray = Color(0xFF8C9AA3)
+val SoftWhite = Color(0xFFFFFFFF)
+val EnemyGreen = Color(0xFF7ED957)
+val DangerRed = Color(0xFFD84315)

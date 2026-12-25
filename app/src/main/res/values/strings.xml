@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Bird Smash</string>
+    <string name="tagline">100 Levels • Slingshot Physics</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_levels">Levels</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_exit">Exit</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_next_level">Next Level</string>
+    <string name="btn_reset_progress">Reset Progress</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Reset</string>
+    <string name="title_levels">Select Level</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_paused">Paused</string>
+    <string name="title_victory">Victory!</string>
+    <string name="title_game_over">Out of Birds!</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_restart">Restart level</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_star_filled">Star earned</string>
+    <string name="cd_star_empty">Star not earned</string>
+    <string name="cd_locked_level">Locked level</string>
+    <string name="cd_boss_badge">Boss level</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_music_toggle">Toggle background music</string>
+    <string name="cd_backdrop">Bird Smash sunny meadow scenery</string>
+</resources>

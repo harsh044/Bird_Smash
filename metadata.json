@@ -1,0 +1,6 @@
+{
+  "name": "Bird Smash",
+  "description": "100-level slingshot physics puzzle game with destructible wood, glass, and stone towers, special bird abilities, and cartoon boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
